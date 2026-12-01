@@ -1,9 +1,9 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYmxuUElHR1Vra254RXNSQnl2U0FGeVdoTmVsT2QrUFhXRTJmZjR4QzJOQ2FQUlB4NHd4Q2hHMHlENGFGdUY0bS9hM2p0SDYzdENUTU53MWZ5T3hrdGxtSXEyZDNMT3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ1NjM0CWZpbGU6Sm95ZnVsLVNjaG9vbCBUcmFja2VyXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMAoycWhxK3BNamlBbXhxY2FiRjQ1ZEw3cmI2NkRjblJUeVh4Nm1LRFQrbXQ4VVE4Ly9yUnV4WGd0NXRPY3NXMzFIK3dQaFo3WWZ6ZFJKM1Q1VFVvNGtBQT09Cg==",
-      "url": "https://github.com/s-nix0/joyful-school-tracker-downloads/releases/download/v0.2.0/Joyful-School-Tracker-0.2.0-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYmxuUElHR1Vra2xENWd6NXBYVk15OHNuV2MvNjByRE5TRWtyU0w2YjR4TEo1dFFlNXBZK0F2U2srQzRUZVQrNkhnTE14WC9EclF5UVRoMFIvbEp3NThmb0ozOWIzYmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY4MTI5CWZpbGU6Sm95ZnVsLVNjaG9vbCBUcmFja2VyXzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQpnaFJTMG1wN2hic2l0WlVXVks4ZytNcmthbWVtMXc2NzVzZm1OdVJOaDQ3WWRUUmtDSHZQK2RCLzN4Y0ViUjdrSzN0K1NhbG5hbWY1R0hNZDNmKzVEQT09Cg==",
+      "url": "https://github.com/s-nix0/joyful-school-tracker-downloads/releases/download/v0.2.1/Joyful-School-Tracker-0.2.1-x64-setup.exe"
     }
   }
 }
